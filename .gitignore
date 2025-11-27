@@ -1,0 +1,80 @@
+# === Java & Maven ===
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Compiled class files
+*.class
+
+# Packaged files
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+# Generally avoid committing standalone JARs (artifacts will be under target/)
+*.jar
+
+# Logs & JVM crash logs
+*.log
+logs/
+hs_err_pid*.log
+replay_pid*.log
+heapdump*.hprof
+
+# Build outputs (other tools/IDEs)
+build/
+out/
+
+# === IDEs ===
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Keep shared run configurations committed
+!.run/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# === OS & Misc ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.Trash-*/
+
+# Env / secrets
+.env
+.env.*
+
+# Maven Wrapper (keep these if added to the project)
+!mvnw
+!mvnw.cmd
+!.mvn/
